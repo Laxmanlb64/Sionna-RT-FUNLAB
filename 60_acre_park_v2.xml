@@ -1,0 +1,1005 @@
+<scene version="2.1.0">
+
+<!-- Defaults, these can be set via the command line: -Darg=value -->
+
+
+<!-- Camera and Rendering Parameters -->
+
+	<integrator type="path" id="elm__0" name="elm__0">
+		<integer name="max_depth" value="12"/>
+	</integrator>
+
+<!-- Materials -->
+
+	<bsdf type="twosided" id="mat-itu_tree" name="mat-itu_tree">
+		<bsdf type="diffuse" name="bsdf">
+			<rgb value="0.016153 0.170126 0.000000" name="reflectance"/>
+		</bsdf>
+	</bsdf>
+	<bsdf type="twosided" id="mat-itu_wood" name="mat-itu_wood">
+		<bsdf type="principled" name="bsdf">
+			<rgb value="0.106964 0.042052 0.000000" name="base_color"/>
+			<rgb value="1.000000 1.000000 1.000000" name="spec_tint"/>
+			<float name="spec_trans" value="0.000000"/>
+			<float name="metallic" value="0.000000"/>
+			<float name="anisotropic" value="0.000000"/>
+			<float name="roughness" value="0.250000"/>
+			<float name="sheen" value="0.000000"/>
+			<rgb value="1.000000 1.000000 1.000000" name="sheen_tint"/>
+			<float name="clearcoat" value="0.000000"/>
+			<float name="clearcoat_gloss" value="0.000900"/>
+			<float name="specular" value="0.500000"/>
+		</bsdf>
+	</bsdf>
+	<bsdf type="twosided" id="mat-itu_ceiling_board" name="mat-itu_ceiling_board">
+		<bsdf type="diffuse" name="bsdf">
+			<rgb value="0.216974 0.014421 0.006763" name="reflectance"/>
+		</bsdf>
+	</bsdf>
+	<bsdf type="twosided" id="mat-itu_very_dry_ground" name="mat-itu_very_dry_ground">
+		<bsdf type="diffuse" name="bsdf">
+			<rgb value="0.015541 0.008107 0.012707" name="reflectance"/>
+		</bsdf>
+	</bsdf>
+	<bsdf type="twosided" id="mat-itu_wet_ground" name="mat-itu_wet_ground">
+		<bsdf type="diffuse" name="bsdf">
+			<rgb value="0.085287 0.456312 0.042116" name="reflectance"/>
+		</bsdf>
+	</bsdf>
+
+<!-- Emitters -->
+
+
+<!-- Shapes -->
+
+	<shape type="ply" id="mesh-Tree_001-itu_tree" name="mesh-Tree_001-itu_tree">
+		<string name="filename" value="meshes/Tree_001-itu_tree.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_tree" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_001-itu_wood" name="mesh-Tree_001-itu_wood">
+		<string name="filename" value="meshes/Tree_001-itu_wood.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_wood" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_002-itu_tree" name="mesh-Tree_002-itu_tree">
+		<string name="filename" value="meshes/Tree_002-itu_tree.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_tree" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_002-itu_wood" name="mesh-Tree_002-itu_wood">
+		<string name="filename" value="meshes/Tree_002-itu_wood.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_wood" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_004-itu_tree" name="mesh-Tree_004-itu_tree">
+		<string name="filename" value="meshes/Tree_004-itu_tree.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_tree" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_004-itu_wood" name="mesh-Tree_004-itu_wood">
+		<string name="filename" value="meshes/Tree_004-itu_wood.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_wood" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_006-itu_tree" name="mesh-Tree_006-itu_tree">
+		<string name="filename" value="meshes/Tree_006-itu_tree.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_tree" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_006-itu_wood" name="mesh-Tree_006-itu_wood">
+		<string name="filename" value="meshes/Tree_006-itu_wood.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_wood" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_008-itu_tree" name="mesh-Tree_008-itu_tree">
+		<string name="filename" value="meshes/Tree_008-itu_tree.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_tree" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_008-itu_wood" name="mesh-Tree_008-itu_wood">
+		<string name="filename" value="meshes/Tree_008-itu_wood.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_wood" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_012-itu_tree" name="mesh-Tree_012-itu_tree">
+		<string name="filename" value="meshes/Tree_012-itu_tree.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_tree" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_012-itu_wood" name="mesh-Tree_012-itu_wood">
+		<string name="filename" value="meshes/Tree_012-itu_wood.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_wood" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_013-itu_tree" name="mesh-Tree_013-itu_tree">
+		<string name="filename" value="meshes/Tree_013-itu_tree.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_tree" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_013-itu_wood" name="mesh-Tree_013-itu_wood">
+		<string name="filename" value="meshes/Tree_013-itu_wood.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_wood" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_016-itu_tree" name="mesh-Tree_016-itu_tree">
+		<string name="filename" value="meshes/Tree_016-itu_tree.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_tree" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_016-itu_wood" name="mesh-Tree_016-itu_wood">
+		<string name="filename" value="meshes/Tree_016-itu_wood.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_wood" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_017-itu_tree" name="mesh-Tree_017-itu_tree">
+		<string name="filename" value="meshes/Tree_017-itu_tree.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_tree" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_017-itu_wood" name="mesh-Tree_017-itu_wood">
+		<string name="filename" value="meshes/Tree_017-itu_wood.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_wood" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_018-itu_tree" name="mesh-Tree_018-itu_tree">
+		<string name="filename" value="meshes/Tree_018-itu_tree.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_tree" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_018-itu_wood" name="mesh-Tree_018-itu_wood">
+		<string name="filename" value="meshes/Tree_018-itu_wood.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_wood" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_019-itu_tree" name="mesh-Tree_019-itu_tree">
+		<string name="filename" value="meshes/Tree_019-itu_tree.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_tree" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_019-itu_wood" name="mesh-Tree_019-itu_wood">
+		<string name="filename" value="meshes/Tree_019-itu_wood.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_wood" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_020-itu_tree" name="mesh-Tree_020-itu_tree">
+		<string name="filename" value="meshes/Tree_020-itu_tree.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_tree" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_020-itu_wood" name="mesh-Tree_020-itu_wood">
+		<string name="filename" value="meshes/Tree_020-itu_wood.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_wood" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_021-itu_tree" name="mesh-Tree_021-itu_tree">
+		<string name="filename" value="meshes/Tree_021-itu_tree.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_tree" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_021-itu_wood" name="mesh-Tree_021-itu_wood">
+		<string name="filename" value="meshes/Tree_021-itu_wood.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_wood" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_022-itu_tree" name="mesh-Tree_022-itu_tree">
+		<string name="filename" value="meshes/Tree_022-itu_tree.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_tree" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_022-itu_wood" name="mesh-Tree_022-itu_wood">
+		<string name="filename" value="meshes/Tree_022-itu_wood.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_wood" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_023-itu_tree" name="mesh-Tree_023-itu_tree">
+		<string name="filename" value="meshes/Tree_023-itu_tree.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_tree" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_023-itu_wood" name="mesh-Tree_023-itu_wood">
+		<string name="filename" value="meshes/Tree_023-itu_wood.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_wood" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_024-itu_tree" name="mesh-Tree_024-itu_tree">
+		<string name="filename" value="meshes/Tree_024-itu_tree.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_tree" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_024-itu_wood" name="mesh-Tree_024-itu_wood">
+		<string name="filename" value="meshes/Tree_024-itu_wood.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_wood" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_025-itu_tree" name="mesh-Tree_025-itu_tree">
+		<string name="filename" value="meshes/Tree_025-itu_tree.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_tree" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_025-itu_wood" name="mesh-Tree_025-itu_wood">
+		<string name="filename" value="meshes/Tree_025-itu_wood.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_wood" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_026-itu_tree" name="mesh-Tree_026-itu_tree">
+		<string name="filename" value="meshes/Tree_026-itu_tree.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_tree" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_026-itu_wood" name="mesh-Tree_026-itu_wood">
+		<string name="filename" value="meshes/Tree_026-itu_wood.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_wood" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_027-itu_tree" name="mesh-Tree_027-itu_tree">
+		<string name="filename" value="meshes/Tree_027-itu_tree.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_tree" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_027-itu_wood" name="mesh-Tree_027-itu_wood">
+		<string name="filename" value="meshes/Tree_027-itu_wood.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_wood" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_028-itu_tree" name="mesh-Tree_028-itu_tree">
+		<string name="filename" value="meshes/Tree_028-itu_tree.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_tree" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_028-itu_wood" name="mesh-Tree_028-itu_wood">
+		<string name="filename" value="meshes/Tree_028-itu_wood.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_wood" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_029-itu_tree" name="mesh-Tree_029-itu_tree">
+		<string name="filename" value="meshes/Tree_029-itu_tree.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_tree" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_029-itu_wood" name="mesh-Tree_029-itu_wood">
+		<string name="filename" value="meshes/Tree_029-itu_wood.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_wood" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_003-itu_tree" name="mesh-Tree_003-itu_tree">
+		<string name="filename" value="meshes/Tree_003-itu_tree.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_tree" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_003-itu_wood" name="mesh-Tree_003-itu_wood">
+		<string name="filename" value="meshes/Tree_003-itu_wood.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_wood" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_005-itu_tree" name="mesh-Tree_005-itu_tree">
+		<string name="filename" value="meshes/Tree_005-itu_tree.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_tree" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_005-itu_wood" name="mesh-Tree_005-itu_wood">
+		<string name="filename" value="meshes/Tree_005-itu_wood.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_wood" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_007-itu_tree" name="mesh-Tree_007-itu_tree">
+		<string name="filename" value="meshes/Tree_007-itu_tree.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_tree" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_007-itu_wood" name="mesh-Tree_007-itu_wood">
+		<string name="filename" value="meshes/Tree_007-itu_wood.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_wood" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_009-itu_tree" name="mesh-Tree_009-itu_tree">
+		<string name="filename" value="meshes/Tree_009-itu_tree.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_tree" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_009-itu_wood" name="mesh-Tree_009-itu_wood">
+		<string name="filename" value="meshes/Tree_009-itu_wood.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_wood" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_010-itu_tree" name="mesh-Tree_010-itu_tree">
+		<string name="filename" value="meshes/Tree_010-itu_tree.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_tree" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_010-itu_wood" name="mesh-Tree_010-itu_wood">
+		<string name="filename" value="meshes/Tree_010-itu_wood.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_wood" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_011-itu_tree" name="mesh-Tree_011-itu_tree">
+		<string name="filename" value="meshes/Tree_011-itu_tree.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_tree" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_011-itu_wood" name="mesh-Tree_011-itu_wood">
+		<string name="filename" value="meshes/Tree_011-itu_wood.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_wood" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_014-itu_tree" name="mesh-Tree_014-itu_tree">
+		<string name="filename" value="meshes/Tree_014-itu_tree.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_tree" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_014-itu_wood" name="mesh-Tree_014-itu_wood">
+		<string name="filename" value="meshes/Tree_014-itu_wood.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_wood" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_015-itu_tree" name="mesh-Tree_015-itu_tree">
+		<string name="filename" value="meshes/Tree_015-itu_tree.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_tree" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_015-itu_wood" name="mesh-Tree_015-itu_wood">
+		<string name="filename" value="meshes/Tree_015-itu_wood.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_wood" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_030-itu_tree" name="mesh-Tree_030-itu_tree">
+		<string name="filename" value="meshes/Tree_030-itu_tree.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_tree" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_030-itu_wood" name="mesh-Tree_030-itu_wood">
+		<string name="filename" value="meshes/Tree_030-itu_wood.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_wood" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_031-itu_tree" name="mesh-Tree_031-itu_tree">
+		<string name="filename" value="meshes/Tree_031-itu_tree.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_tree" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_031-itu_wood" name="mesh-Tree_031-itu_wood">
+		<string name="filename" value="meshes/Tree_031-itu_wood.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_wood" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_032-itu_tree" name="mesh-Tree_032-itu_tree">
+		<string name="filename" value="meshes/Tree_032-itu_tree.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_tree" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_032-itu_wood" name="mesh-Tree_032-itu_wood">
+		<string name="filename" value="meshes/Tree_032-itu_wood.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_wood" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_033-itu_tree" name="mesh-Tree_033-itu_tree">
+		<string name="filename" value="meshes/Tree_033-itu_tree.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_tree" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_033-itu_wood" name="mesh-Tree_033-itu_wood">
+		<string name="filename" value="meshes/Tree_033-itu_wood.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_wood" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_034-itu_tree" name="mesh-Tree_034-itu_tree">
+		<string name="filename" value="meshes/Tree_034-itu_tree.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_tree" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_034-itu_wood" name="mesh-Tree_034-itu_wood">
+		<string name="filename" value="meshes/Tree_034-itu_wood.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_wood" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_035-itu_tree" name="mesh-Tree_035-itu_tree">
+		<string name="filename" value="meshes/Tree_035-itu_tree.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_tree" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_035-itu_wood" name="mesh-Tree_035-itu_wood">
+		<string name="filename" value="meshes/Tree_035-itu_wood.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_wood" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_036-itu_tree" name="mesh-Tree_036-itu_tree">
+		<string name="filename" value="meshes/Tree_036-itu_tree.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_tree" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_036-itu_wood" name="mesh-Tree_036-itu_wood">
+		<string name="filename" value="meshes/Tree_036-itu_wood.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_wood" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_037-itu_tree" name="mesh-Tree_037-itu_tree">
+		<string name="filename" value="meshes/Tree_037-itu_tree.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_tree" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_037-itu_wood" name="mesh-Tree_037-itu_wood">
+		<string name="filename" value="meshes/Tree_037-itu_wood.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_wood" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_038-itu_tree" name="mesh-Tree_038-itu_tree">
+		<string name="filename" value="meshes/Tree_038-itu_tree.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_tree" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_038-itu_wood" name="mesh-Tree_038-itu_wood">
+		<string name="filename" value="meshes/Tree_038-itu_wood.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_wood" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_039-itu_tree" name="mesh-Tree_039-itu_tree">
+		<string name="filename" value="meshes/Tree_039-itu_tree.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_tree" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_039-itu_wood" name="mesh-Tree_039-itu_wood">
+		<string name="filename" value="meshes/Tree_039-itu_wood.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_wood" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_040-itu_tree" name="mesh-Tree_040-itu_tree">
+		<string name="filename" value="meshes/Tree_040-itu_tree.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_tree" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_040-itu_wood" name="mesh-Tree_040-itu_wood">
+		<string name="filename" value="meshes/Tree_040-itu_wood.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_wood" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_041-itu_tree" name="mesh-Tree_041-itu_tree">
+		<string name="filename" value="meshes/Tree_041-itu_tree.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_tree" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_041-itu_wood" name="mesh-Tree_041-itu_wood">
+		<string name="filename" value="meshes/Tree_041-itu_wood.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_wood" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_042-itu_tree" name="mesh-Tree_042-itu_tree">
+		<string name="filename" value="meshes/Tree_042-itu_tree.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_tree" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_042-itu_wood" name="mesh-Tree_042-itu_wood">
+		<string name="filename" value="meshes/Tree_042-itu_wood.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_wood" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_043-itu_tree" name="mesh-Tree_043-itu_tree">
+		<string name="filename" value="meshes/Tree_043-itu_tree.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_tree" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_043-itu_wood" name="mesh-Tree_043-itu_wood">
+		<string name="filename" value="meshes/Tree_043-itu_wood.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_wood" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_044-itu_tree" name="mesh-Tree_044-itu_tree">
+		<string name="filename" value="meshes/Tree_044-itu_tree.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_tree" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_044-itu_wood" name="mesh-Tree_044-itu_wood">
+		<string name="filename" value="meshes/Tree_044-itu_wood.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_wood" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_045-itu_tree" name="mesh-Tree_045-itu_tree">
+		<string name="filename" value="meshes/Tree_045-itu_tree.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_tree" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_045-itu_wood" name="mesh-Tree_045-itu_wood">
+		<string name="filename" value="meshes/Tree_045-itu_wood.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_wood" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_046-itu_tree" name="mesh-Tree_046-itu_tree">
+		<string name="filename" value="meshes/Tree_046-itu_tree.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_tree" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_046-itu_wood" name="mesh-Tree_046-itu_wood">
+		<string name="filename" value="meshes/Tree_046-itu_wood.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_wood" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_047-itu_tree" name="mesh-Tree_047-itu_tree">
+		<string name="filename" value="meshes/Tree_047-itu_tree.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_tree" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_047-itu_wood" name="mesh-Tree_047-itu_wood">
+		<string name="filename" value="meshes/Tree_047-itu_wood.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_wood" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_048-itu_tree" name="mesh-Tree_048-itu_tree">
+		<string name="filename" value="meshes/Tree_048-itu_tree.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_tree" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_048-itu_wood" name="mesh-Tree_048-itu_wood">
+		<string name="filename" value="meshes/Tree_048-itu_wood.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_wood" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_049-itu_tree" name="mesh-Tree_049-itu_tree">
+		<string name="filename" value="meshes/Tree_049-itu_tree.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_tree" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_049-itu_wood" name="mesh-Tree_049-itu_wood">
+		<string name="filename" value="meshes/Tree_049-itu_wood.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_wood" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_050-itu_tree" name="mesh-Tree_050-itu_tree">
+		<string name="filename" value="meshes/Tree_050-itu_tree.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_tree" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_050-itu_wood" name="mesh-Tree_050-itu_wood">
+		<string name="filename" value="meshes/Tree_050-itu_wood.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_wood" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_051-itu_tree" name="mesh-Tree_051-itu_tree">
+		<string name="filename" value="meshes/Tree_051-itu_tree.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_tree" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_051-itu_wood" name="mesh-Tree_051-itu_wood">
+		<string name="filename" value="meshes/Tree_051-itu_wood.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_wood" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_052-itu_tree" name="mesh-Tree_052-itu_tree">
+		<string name="filename" value="meshes/Tree_052-itu_tree.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_tree" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_052-itu_wood" name="mesh-Tree_052-itu_wood">
+		<string name="filename" value="meshes/Tree_052-itu_wood.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_wood" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_053-itu_tree" name="mesh-Tree_053-itu_tree">
+		<string name="filename" value="meshes/Tree_053-itu_tree.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_tree" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_053-itu_wood" name="mesh-Tree_053-itu_wood">
+		<string name="filename" value="meshes/Tree_053-itu_wood.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_wood" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_054-itu_tree" name="mesh-Tree_054-itu_tree">
+		<string name="filename" value="meshes/Tree_054-itu_tree.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_tree" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_054-itu_wood" name="mesh-Tree_054-itu_wood">
+		<string name="filename" value="meshes/Tree_054-itu_wood.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_wood" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_055-itu_tree" name="mesh-Tree_055-itu_tree">
+		<string name="filename" value="meshes/Tree_055-itu_tree.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_tree" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_055-itu_wood" name="mesh-Tree_055-itu_wood">
+		<string name="filename" value="meshes/Tree_055-itu_wood.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_wood" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_056-itu_tree" name="mesh-Tree_056-itu_tree">
+		<string name="filename" value="meshes/Tree_056-itu_tree.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_tree" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_056-itu_wood" name="mesh-Tree_056-itu_wood">
+		<string name="filename" value="meshes/Tree_056-itu_wood.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_wood" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_057-itu_tree" name="mesh-Tree_057-itu_tree">
+		<string name="filename" value="meshes/Tree_057-itu_tree.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_tree" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_057-itu_wood" name="mesh-Tree_057-itu_wood">
+		<string name="filename" value="meshes/Tree_057-itu_wood.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_wood" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_058-itu_tree" name="mesh-Tree_058-itu_tree">
+		<string name="filename" value="meshes/Tree_058-itu_tree.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_tree" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_058-itu_wood" name="mesh-Tree_058-itu_wood">
+		<string name="filename" value="meshes/Tree_058-itu_wood.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_wood" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_059-itu_tree" name="mesh-Tree_059-itu_tree">
+		<string name="filename" value="meshes/Tree_059-itu_tree.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_tree" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_059-itu_wood" name="mesh-Tree_059-itu_wood">
+		<string name="filename" value="meshes/Tree_059-itu_wood.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_wood" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_060-itu_tree" name="mesh-Tree_060-itu_tree">
+		<string name="filename" value="meshes/Tree_060-itu_tree.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_tree" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_060-itu_wood" name="mesh-Tree_060-itu_wood">
+		<string name="filename" value="meshes/Tree_060-itu_wood.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_wood" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_061-itu_tree" name="mesh-Tree_061-itu_tree">
+		<string name="filename" value="meshes/Tree_061-itu_tree.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_tree" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_061-itu_wood" name="mesh-Tree_061-itu_wood">
+		<string name="filename" value="meshes/Tree_061-itu_wood.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_wood" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_062-itu_tree" name="mesh-Tree_062-itu_tree">
+		<string name="filename" value="meshes/Tree_062-itu_tree.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_tree" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_062-itu_wood" name="mesh-Tree_062-itu_wood">
+		<string name="filename" value="meshes/Tree_062-itu_wood.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_wood" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_063-itu_tree" name="mesh-Tree_063-itu_tree">
+		<string name="filename" value="meshes/Tree_063-itu_tree.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_tree" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_063-itu_wood" name="mesh-Tree_063-itu_wood">
+		<string name="filename" value="meshes/Tree_063-itu_wood.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_wood" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_064-itu_tree" name="mesh-Tree_064-itu_tree">
+		<string name="filename" value="meshes/Tree_064-itu_tree.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_tree" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_064-itu_wood" name="mesh-Tree_064-itu_wood">
+		<string name="filename" value="meshes/Tree_064-itu_wood.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_wood" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_065-itu_tree" name="mesh-Tree_065-itu_tree">
+		<string name="filename" value="meshes/Tree_065-itu_tree.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_tree" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_065-itu_wood" name="mesh-Tree_065-itu_wood">
+		<string name="filename" value="meshes/Tree_065-itu_wood.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_wood" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_066-itu_tree" name="mesh-Tree_066-itu_tree">
+		<string name="filename" value="meshes/Tree_066-itu_tree.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_tree" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_066-itu_wood" name="mesh-Tree_066-itu_wood">
+		<string name="filename" value="meshes/Tree_066-itu_wood.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_wood" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_067-itu_tree" name="mesh-Tree_067-itu_tree">
+		<string name="filename" value="meshes/Tree_067-itu_tree.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_tree" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_067-itu_wood" name="mesh-Tree_067-itu_wood">
+		<string name="filename" value="meshes/Tree_067-itu_wood.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_wood" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_068-itu_tree" name="mesh-Tree_068-itu_tree">
+		<string name="filename" value="meshes/Tree_068-itu_tree.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_tree" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_068-itu_wood" name="mesh-Tree_068-itu_wood">
+		<string name="filename" value="meshes/Tree_068-itu_wood.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_wood" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_069-itu_tree" name="mesh-Tree_069-itu_tree">
+		<string name="filename" value="meshes/Tree_069-itu_tree.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_tree" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_069-itu_wood" name="mesh-Tree_069-itu_wood">
+		<string name="filename" value="meshes/Tree_069-itu_wood.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_wood" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_070-itu_tree" name="mesh-Tree_070-itu_tree">
+		<string name="filename" value="meshes/Tree_070-itu_tree.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_tree" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_070-itu_wood" name="mesh-Tree_070-itu_wood">
+		<string name="filename" value="meshes/Tree_070-itu_wood.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_wood" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_071-itu_tree" name="mesh-Tree_071-itu_tree">
+		<string name="filename" value="meshes/Tree_071-itu_tree.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_tree" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_071-itu_wood" name="mesh-Tree_071-itu_wood">
+		<string name="filename" value="meshes/Tree_071-itu_wood.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_wood" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_072-itu_tree" name="mesh-Tree_072-itu_tree">
+		<string name="filename" value="meshes/Tree_072-itu_tree.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_tree" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_072-itu_wood" name="mesh-Tree_072-itu_wood">
+		<string name="filename" value="meshes/Tree_072-itu_wood.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_wood" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_073-itu_tree" name="mesh-Tree_073-itu_tree">
+		<string name="filename" value="meshes/Tree_073-itu_tree.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_tree" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_073-itu_wood" name="mesh-Tree_073-itu_wood">
+		<string name="filename" value="meshes/Tree_073-itu_wood.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_wood" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_074-itu_tree" name="mesh-Tree_074-itu_tree">
+		<string name="filename" value="meshes/Tree_074-itu_tree.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_tree" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_074-itu_wood" name="mesh-Tree_074-itu_wood">
+		<string name="filename" value="meshes/Tree_074-itu_wood.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_wood" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_075-itu_tree" name="mesh-Tree_075-itu_tree">
+		<string name="filename" value="meshes/Tree_075-itu_tree.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_tree" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_075-itu_wood" name="mesh-Tree_075-itu_wood">
+		<string name="filename" value="meshes/Tree_075-itu_wood.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_wood" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_076-itu_tree" name="mesh-Tree_076-itu_tree">
+		<string name="filename" value="meshes/Tree_076-itu_tree.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_tree" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_076-itu_wood" name="mesh-Tree_076-itu_wood">
+		<string name="filename" value="meshes/Tree_076-itu_wood.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_wood" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_077-itu_tree" name="mesh-Tree_077-itu_tree">
+		<string name="filename" value="meshes/Tree_077-itu_tree.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_tree" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_077-itu_wood" name="mesh-Tree_077-itu_wood">
+		<string name="filename" value="meshes/Tree_077-itu_wood.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_wood" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_078-itu_tree" name="mesh-Tree_078-itu_tree">
+		<string name="filename" value="meshes/Tree_078-itu_tree.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_tree" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_078-itu_wood" name="mesh-Tree_078-itu_wood">
+		<string name="filename" value="meshes/Tree_078-itu_wood.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_wood" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_079-itu_tree" name="mesh-Tree_079-itu_tree">
+		<string name="filename" value="meshes/Tree_079-itu_tree.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_tree" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_079-itu_wood" name="mesh-Tree_079-itu_wood">
+		<string name="filename" value="meshes/Tree_079-itu_wood.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_wood" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_080-itu_tree" name="mesh-Tree_080-itu_tree">
+		<string name="filename" value="meshes/Tree_080-itu_tree.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_tree" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_080-itu_wood" name="mesh-Tree_080-itu_wood">
+		<string name="filename" value="meshes/Tree_080-itu_wood.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_wood" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_081-itu_tree" name="mesh-Tree_081-itu_tree">
+		<string name="filename" value="meshes/Tree_081-itu_tree.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_tree" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_081-itu_wood" name="mesh-Tree_081-itu_wood">
+		<string name="filename" value="meshes/Tree_081-itu_wood.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_wood" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_082-itu_tree" name="mesh-Tree_082-itu_tree">
+		<string name="filename" value="meshes/Tree_082-itu_tree.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_tree" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_082-itu_wood" name="mesh-Tree_082-itu_wood">
+		<string name="filename" value="meshes/Tree_082-itu_wood.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_wood" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_083-itu_tree" name="mesh-Tree_083-itu_tree">
+		<string name="filename" value="meshes/Tree_083-itu_tree.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_tree" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_083-itu_wood" name="mesh-Tree_083-itu_wood">
+		<string name="filename" value="meshes/Tree_083-itu_wood.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_wood" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_084-itu_tree" name="mesh-Tree_084-itu_tree">
+		<string name="filename" value="meshes/Tree_084-itu_tree.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_tree" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_084-itu_wood" name="mesh-Tree_084-itu_wood">
+		<string name="filename" value="meshes/Tree_084-itu_wood.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_wood" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_086-itu_tree" name="mesh-Tree_086-itu_tree">
+		<string name="filename" value="meshes/Tree_086-itu_tree.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_tree" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_086-itu_wood" name="mesh-Tree_086-itu_wood">
+		<string name="filename" value="meshes/Tree_086-itu_wood.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_wood" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_087-itu_tree" name="mesh-Tree_087-itu_tree">
+		<string name="filename" value="meshes/Tree_087-itu_tree.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_tree" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_087-itu_wood" name="mesh-Tree_087-itu_wood">
+		<string name="filename" value="meshes/Tree_087-itu_wood.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_wood" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_088-itu_tree" name="mesh-Tree_088-itu_tree">
+		<string name="filename" value="meshes/Tree_088-itu_tree.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_tree" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_088-itu_wood" name="mesh-Tree_088-itu_wood">
+		<string name="filename" value="meshes/Tree_088-itu_wood.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_wood" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_089-itu_tree" name="mesh-Tree_089-itu_tree">
+		<string name="filename" value="meshes/Tree_089-itu_tree.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_tree" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_089-itu_wood" name="mesh-Tree_089-itu_wood">
+		<string name="filename" value="meshes/Tree_089-itu_wood.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_wood" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_090-itu_tree" name="mesh-Tree_090-itu_tree">
+		<string name="filename" value="meshes/Tree_090-itu_tree.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_tree" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Tree_090-itu_wood" name="mesh-Tree_090-itu_wood">
+		<string name="filename" value="meshes/Tree_090-itu_wood.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_wood" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-map_14_osm_buildings-itu_ceiling_board" name="mesh-map_14_osm_buildings-itu_ceiling_board">
+		<string name="filename" value="meshes/map_14_osm_buildings-itu_ceiling_board.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-map_14_osm_buildings-itu_ceiling_board-001" name="mesh-map_14_osm_buildings-itu_ceiling_board-001">
+		<string name="filename" value="meshes/map_14_osm_buildings-itu_ceiling_board-001.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_ceiling_board" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-map_14_osm_roads_residential" name="mesh-map_14_osm_roads_residential">
+		<string name="filename" value="meshes/map_14_osm_roads_residential.ply"/>
+		<ref id="mat-itu_very_dry_ground" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-map_14_osm_roads_service" name="mesh-map_14_osm_roads_service">
+		<string name="filename" value="meshes/map_14_osm_roads_service.ply"/>
+		<ref id="mat-itu_very_dry_ground" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-map_14_osm_paths_steps" name="mesh-map_14_osm_paths_steps">
+		<string name="filename" value="meshes/map_14_osm_paths_steps.ply"/>
+		<ref id="mat-itu_very_dry_ground" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-map_14_osm_paths_footway" name="mesh-map_14_osm_paths_footway">
+		<string name="filename" value="meshes/map_14_osm_paths_footway.ply"/>
+		<ref id="mat-itu_very_dry_ground" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-map_14_osm_vegetation" name="mesh-map_14_osm_vegetation">
+		<string name="filename" value="meshes/map_14_osm_vegetation.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_wet_ground" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-map_14_osm_paths_cycleway" name="mesh-map_14_osm_paths_cycleway">
+		<string name="filename" value="meshes/map_14_osm_paths_cycleway.ply"/>
+		<ref id="mat-itu_very_dry_ground" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-map_14_osm_roads_tertiary" name="mesh-map_14_osm_roads_tertiary">
+		<string name="filename" value="meshes/map_14_osm_roads_tertiary.ply"/>
+		<ref id="mat-itu_very_dry_ground" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-map_14_osm_roads_primary" name="mesh-map_14_osm_roads_primary">
+		<string name="filename" value="meshes/map_14_osm_roads_primary.ply"/>
+		<ref id="mat-itu_very_dry_ground" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-map_14_osm_paths_bridleway" name="mesh-map_14_osm_paths_bridleway">
+		<string name="filename" value="meshes/map_14_osm_paths_bridleway.ply"/>
+		<ref id="mat-itu_very_dry_ground" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-map_14_osm_forest" name="mesh-map_14_osm_forest">
+		<string name="filename" value="meshes/map_14_osm_forest.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_wet_ground" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Plane" name="mesh-Plane">
+		<string name="filename" value="meshes/Plane.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_wet_ground" name="bsdf"/>
+	</shape>
+
+<!-- Volumes -->
+
+</scene>

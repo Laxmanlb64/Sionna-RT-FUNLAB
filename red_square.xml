@@ -1,0 +1,387 @@
+<scene version="2.1.0">
+
+<!-- Defaults, these can be set via the command line: -Darg=value -->
+
+
+<!-- Camera and Rendering Parameters -->
+
+	<integrator type="path" id="elm__0" name="elm__0">
+		<integer name="max_depth" value="12"/>
+	</integrator>
+
+<!-- Materials -->
+
+	<bsdf type="twosided" id="mat-itu_concrete" name="mat-itu_concrete">
+		<bsdf type="diffuse" name="bsdf">
+			<rgb value="1.000000 1.000000 1.000000" name="reflectance"/>
+		</bsdf>
+	</bsdf>
+	<bsdf type="diffuse" id="mat-itu_marble" name="mat-itu_marble">
+		<rgb value="1.000000 0.909924 0.400835" name="reflectance"/>
+	</bsdf>
+	<bsdf type="diffuse" id="mat-itu_metal" name="mat-itu_metal">
+		<rgb value="0.075132 0.065488 0.055774" name="reflectance"/>
+	</bsdf>
+
+<!-- Emitters -->
+
+
+<!-- Shapes -->
+
+	<shape type="ply" id="mesh-Plane" name="mesh-Plane">
+		<string name="filename" value="meshes/Plane.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_concrete" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Kane_Hall-itu_marble" name="mesh-Kane_Hall-itu_marble">
+		<string name="filename" value="meshes/Kane_Hall-itu_marble.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_marble" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Kane_Hall-itu_metal" name="mesh-Kane_Hall-itu_metal">
+		<string name="filename" value="meshes/Kane_Hall-itu_metal.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_metal" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Odegaard_Undergraduate_Library-itu_marble" name="mesh-Odegaard_Undergraduate_Library-itu_marble">
+		<string name="filename" value="meshes/Odegaard_Undergraduate_Library-itu_marble.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_marble" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Odegaard_Undergraduate_Library-itu_metal" name="mesh-Odegaard_Undergraduate_Library-itu_metal">
+		<string name="filename" value="meshes/Odegaard_Undergraduate_Library-itu_metal.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_metal" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Meany_Hall-itu_marble" name="mesh-Meany_Hall-itu_marble">
+		<string name="filename" value="meshes/Meany_Hall-itu_marble.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_marble" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Meany_Hall-itu_metal" name="mesh-Meany_Hall-itu_metal">
+		<string name="filename" value="meshes/Meany_Hall-itu_metal.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_metal" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Savery_Hall-itu_marble" name="mesh-Savery_Hall-itu_marble">
+		<string name="filename" value="meshes/Savery_Hall-itu_marble.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_marble" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Savery_Hall-itu_metal" name="mesh-Savery_Hall-itu_metal">
+		<string name="filename" value="meshes/Savery_Hall-itu_metal.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_metal" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Sieg_Building-itu_marble" name="mesh-Sieg_Building-itu_marble">
+		<string name="filename" value="meshes/Sieg_Building-itu_marble.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_marble" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Sieg_Building-itu_metal" name="mesh-Sieg_Building-itu_metal">
+		<string name="filename" value="meshes/Sieg_Building-itu_metal.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_metal" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Parrington_Hall-itu_marble" name="mesh-Parrington_Hall-itu_marble">
+		<string name="filename" value="meshes/Parrington_Hall-itu_marble.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_marble" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Parrington_Hall-itu_metal" name="mesh-Parrington_Hall-itu_metal">
+		<string name="filename" value="meshes/Parrington_Hall-itu_metal.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_metal" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Atmospheric_Sciences-Geophysics_Building-itu_marble" name="mesh-Atmospheric_Sciences-Geophysics_Building-itu_marble">
+		<string name="filename" value="meshes/Atmospheric_Sciences-Geophysics_Building-itu_marble.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_marble" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Atmospheric_Sciences-Geophysics_Building-itu_metal" name="mesh-Atmospheric_Sciences-Geophysics_Building-itu_metal">
+		<string name="filename" value="meshes/Atmospheric_Sciences-Geophysics_Building-itu_metal.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_metal" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Architecture_Hall-itu_marble" name="mesh-Architecture_Hall-itu_marble">
+		<string name="filename" value="meshes/Architecture_Hall-itu_marble.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_marble" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Architecture_Hall-itu_metal" name="mesh-Architecture_Hall-itu_metal">
+		<string name="filename" value="meshes/Architecture_Hall-itu_metal.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_metal" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Guthrie_Hall-itu_marble" name="mesh-Guthrie_Hall-itu_marble">
+		<string name="filename" value="meshes/Guthrie_Hall-itu_marble.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_marble" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Guthrie_Hall-itu_metal" name="mesh-Guthrie_Hall-itu_metal">
+		<string name="filename" value="meshes/Guthrie_Hall-itu_metal.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_metal" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Chemistry_Library_Building-itu_marble" name="mesh-Chemistry_Library_Building-itu_marble">
+		<string name="filename" value="meshes/Chemistry_Library_Building-itu_marble.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_marble" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Chemistry_Library_Building-itu_metal" name="mesh-Chemistry_Library_Building-itu_metal">
+		<string name="filename" value="meshes/Chemistry_Library_Building-itu_metal.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_metal" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Cunningham_Hall-itu_marble" name="mesh-Cunningham_Hall-itu_marble">
+		<string name="filename" value="meshes/Cunningham_Hall-itu_marble.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_marble" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Cunningham_Hall-itu_metal" name="mesh-Cunningham_Hall-itu_metal">
+		<string name="filename" value="meshes/Cunningham_Hall-itu_metal.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_metal" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Gowen_Hall-itu_marble" name="mesh-Gowen_Hall-itu_marble">
+		<string name="filename" value="meshes/Gowen_Hall-itu_marble.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_marble" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Gowen_Hall-itu_metal" name="mesh-Gowen_Hall-itu_metal">
+		<string name="filename" value="meshes/Gowen_Hall-itu_metal.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_metal" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Smith_Hall-itu_marble" name="mesh-Smith_Hall-itu_marble">
+		<string name="filename" value="meshes/Smith_Hall-itu_marble.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_marble" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Smith_Hall-itu_metal" name="mesh-Smith_Hall-itu_metal">
+		<string name="filename" value="meshes/Smith_Hall-itu_metal.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_metal" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Miller_Hall-itu_marble" name="mesh-Miller_Hall-itu_marble">
+		<string name="filename" value="meshes/Miller_Hall-itu_marble.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_marble" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Miller_Hall-itu_metal" name="mesh-Miller_Hall-itu_metal">
+		<string name="filename" value="meshes/Miller_Hall-itu_metal.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_metal" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Bagley_Hall-itu_marble" name="mesh-Bagley_Hall-itu_marble">
+		<string name="filename" value="meshes/Bagley_Hall-itu_marble.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_marble" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Bagley_Hall-itu_metal" name="mesh-Bagley_Hall-itu_metal">
+		<string name="filename" value="meshes/Bagley_Hall-itu_metal.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_metal" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element-itu_marble" name="mesh-element-itu_marble">
+		<string name="filename" value="meshes/element-itu_marble.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_marble" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element-itu_metal" name="mesh-element-itu_metal">
+		<string name="filename" value="meshes/element-itu_metal.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_metal" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_001-itu_marble" name="mesh-element_001-itu_marble">
+		<string name="filename" value="meshes/element_001-itu_marble.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_marble" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_001-itu_metal" name="mesh-element_001-itu_metal">
+		<string name="filename" value="meshes/element_001-itu_metal.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_metal" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Allen_Library-itu_marble" name="mesh-Allen_Library-itu_marble">
+		<string name="filename" value="meshes/Allen_Library-itu_marble.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_marble" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Allen_Library-itu_metal" name="mesh-Allen_Library-itu_metal">
+		<string name="filename" value="meshes/Allen_Library-itu_metal.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_metal" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Molecular_Engineering_and_Sciences-itu_marble" name="mesh-Molecular_Engineering_and_Sciences-itu_marble">
+		<string name="filename" value="meshes/Molecular_Engineering_and_Sciences-itu_marble.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_marble" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Molecular_Engineering_and_Sciences-itu_metal" name="mesh-Molecular_Engineering_and_Sciences-itu_metal">
+		<string name="filename" value="meshes/Molecular_Engineering_and_Sciences-itu_metal.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_metal" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_002-itu_marble" name="mesh-element_002-itu_marble">
+		<string name="filename" value="meshes/element_002-itu_marble.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_marble" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_002-itu_metal" name="mesh-element_002-itu_metal">
+		<string name="filename" value="meshes/element_002-itu_metal.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_metal" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Gatehouse_5-itu_marble" name="mesh-Gatehouse_5-itu_marble">
+		<string name="filename" value="meshes/Gatehouse_5-itu_marble.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_marble" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Gatehouse_5-itu_metal" name="mesh-Gatehouse_5-itu_metal">
+		<string name="filename" value="meshes/Gatehouse_5-itu_metal.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_metal" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_003-itu_marble" name="mesh-element_003-itu_marble">
+		<string name="filename" value="meshes/element_003-itu_marble.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_marble" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_003-itu_metal" name="mesh-element_003-itu_metal">
+		<string name="filename" value="meshes/element_003-itu_metal.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_metal" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_004-itu_marble" name="mesh-element_004-itu_marble">
+		<string name="filename" value="meshes/element_004-itu_marble.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_marble" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_004-itu_metal" name="mesh-element_004-itu_metal">
+		<string name="filename" value="meshes/element_004-itu_metal.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_metal" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_005-itu_marble" name="mesh-element_005-itu_marble">
+		<string name="filename" value="meshes/element_005-itu_marble.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_marble" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_005-itu_metal" name="mesh-element_005-itu_metal">
+		<string name="filename" value="meshes/element_005-itu_metal.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_metal" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-NanoES_Building-itu_marble" name="mesh-NanoES_Building-itu_marble">
+		<string name="filename" value="meshes/NanoES_Building-itu_marble.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_marble" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-NanoES_Building-itu_metal" name="mesh-NanoES_Building-itu_metal">
+		<string name="filename" value="meshes/NanoES_Building-itu_metal.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_metal" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_006-itu_marble" name="mesh-element_006-itu_marble">
+		<string name="filename" value="meshes/element_006-itu_marble.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_marble" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_006-itu_metal" name="mesh-element_006-itu_metal">
+		<string name="filename" value="meshes/element_006-itu_metal.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_metal" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_007-itu_marble" name="mesh-element_007-itu_marble">
+		<string name="filename" value="meshes/element_007-itu_marble.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_marble" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_007-itu_metal" name="mesh-element_007-itu_metal">
+		<string name="filename" value="meshes/element_007-itu_metal.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_metal" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_008-itu_marble" name="mesh-element_008-itu_marble">
+		<string name="filename" value="meshes/element_008-itu_marble.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_marble" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_008-itu_metal" name="mesh-element_008-itu_metal">
+		<string name="filename" value="meshes/element_008-itu_metal.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_metal" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Hans_Rosling_Center-itu_marble" name="mesh-Hans_Rosling_Center-itu_marble">
+		<string name="filename" value="meshes/Hans_Rosling_Center-itu_marble.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_marble" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Hans_Rosling_Center-itu_metal" name="mesh-Hans_Rosling_Center-itu_metal">
+		<string name="filename" value="meshes/Hans_Rosling_Center-itu_metal.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_metal" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Light_Reign-itu_marble" name="mesh-Light_Reign-itu_marble">
+		<string name="filename" value="meshes/Light_Reign-itu_marble.ply"/>
+		<ref id="mat-itu_marble" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Light_Reign-itu_metal" name="mesh-Light_Reign-itu_metal">
+		<string name="filename" value="meshes/Light_Reign-itu_metal.ply"/>
+		<ref id="mat-itu_metal" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_009-itu_marble" name="mesh-element_009-itu_marble">
+		<string name="filename" value="meshes/element_009-itu_marble.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_marble" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-element_009-itu_metal" name="mesh-element_009-itu_metal">
+		<string name="filename" value="meshes/element_009-itu_metal.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_metal" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Suzzallo_Library-itu_metal" name="mesh-Suzzallo_Library-itu_metal">
+		<string name="filename" value="meshes/Suzzallo_Library-itu_metal.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_metal" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Suzzallo_Library-itu_marble" name="mesh-Suzzallo_Library-itu_marble">
+		<string name="filename" value="meshes/Suzzallo_Library-itu_marble.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_marble" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Johnson_Hall-itu_marble" name="mesh-Johnson_Hall-itu_marble">
+		<string name="filename" value="meshes/Johnson_Hall-itu_marble.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_marble" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Johnson_Hall-itu_metal" name="mesh-Johnson_Hall-itu_metal">
+		<string name="filename" value="meshes/Johnson_Hall-itu_metal.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_metal" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Mary_Gates_Hall-itu_marble" name="mesh-Mary_Gates_Hall-itu_marble">
+		<string name="filename" value="meshes/Mary_Gates_Hall-itu_marble.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_marble" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Mary_Gates_Hall-itu_metal" name="mesh-Mary_Gates_Hall-itu_metal">
+		<string name="filename" value="meshes/Mary_Gates_Hall-itu_metal.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_metal" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Gerberding_Hall-itu_marble" name="mesh-Gerberding_Hall-itu_marble">
+		<string name="filename" value="meshes/Gerberding_Hall-itu_marble.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_marble" name="bsdf"/>
+	</shape>
+	<shape type="ply" id="mesh-Gerberding_Hall-itu_metal" name="mesh-Gerberding_Hall-itu_metal">
+		<string name="filename" value="meshes/Gerberding_Hall-itu_metal.ply"/>
+		<boolean name="face_normals" value="true"/>
+		<ref id="mat-itu_metal" name="bsdf"/>
+	</shape>
+
+<!-- Volumes -->
+
+</scene>
